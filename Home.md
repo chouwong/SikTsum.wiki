@@ -1,10 +1,10 @@
 Welcome to the SikTsum wiki!
 
 # Overview
-SikTsum is an auto sender for [LINE: ディズニー ツムツム](http://www.disney.co.jp/games/dtt.html), Disney Tsum Tsum Japan version only, scripted using [SikuliX](http://sikulix.com/). 
+SikTsum is an auto sender tool for [LINE: ディズニー ツムツム](http://www.disney.co.jp/games/dtt.html), Disney Tsum Tsum Japan version only, scripted using [SikuliX](http://sikulix.com/). 
 
-# Requirement
-Computer PC or Mac that can be delegated for collecting coins and sending hearts. You can not use the computer when the tools is running. 
+# Tool Requirement
+Any computer PC/Mac that can be delegated for collecting coins and sending hearts. The tool take controls of your mouse so that you can not use the computer while the tool is running. 
 
 # Configuration  
 Please get the following installed:
@@ -16,4 +16,6 @@ Please get the following installed:
 1. Get BS installed and running;
 1. Have [Line](http://line.me/) register your email account and you do not need to install Line in BS. ([instruction here](https://help.line.me/line/?contentId=20000059));
 1. Drag and Drop TsumTsum.apk to BS2. (TsumTsum.apk is available with the download);
-1. Login to Tsum Tsum with your   
+1. Login to Tsum Tsum with your registered email account
+
+# Running the tool
