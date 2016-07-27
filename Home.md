@@ -1,7 +1,7 @@
 Welcome to the SikTsum wiki!
 
 # Overview
-SikTsum is a auto sender scripted using sikulix. 
+SikTsum is an auto sender scripted using SikuliX. 
 
 # Configuration  
 Please get the following installed
