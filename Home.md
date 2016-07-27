@@ -12,7 +12,7 @@ Any computer PC/Mac that can be delegated for collecting coins and sending heart
 Please get the following installed:
 * Get [Java](http://www.java.com) if you haven't;
 * Download and install [Sikuli 1.1.0 (SikuliX)](https://launchpad.net/sikuli/sikulix/1.1.0);
-* Download [BlueStack 2](www.bluestacks.com). Please make sure you are installing BS2 while SikTsum does not work on BS1.
+* Download [BlueStack 2](http://www.bluestacks.com). Please make sure you are installing BS2 while SikTsum does not work on BS1.
 
 # BS and Tsum Setup
 1. Have your email account ([instruction here](https://help.line.me/line/?contentId=20000059)) registered in [Line](http://line.me/) and no need to install Line in BS.
