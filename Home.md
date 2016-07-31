@@ -23,7 +23,7 @@ Please get the following installed:
 
 # Running the tool
 1. Double click on sikulix.jar in your SikuliX install path to bring up the IDE.
-1. Open the SikuliX project [v0.2](https://github.com/chouwong/SikTsum/releases/tag/v0.2)
+1. Open the SikuliX project [v0.2.1](https://github.com/chouwong/SikTsum/releases/tag/v0.2.1)
 1. Click on the Run icon (Crtl+R) to run
 1. Press Alt-Shift-c to stop
 
